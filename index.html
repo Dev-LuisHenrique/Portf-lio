@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Luis Henrique</title>
+
+    <style>
+        @font-face {
+            font-family: "Claude";
+            src: url("Libre_Baskerville/LibreBaskerville-VariableFont_wght.ttf");
+        }
+
+        @font-face {
+            font-family: "Pixeled";
+            src: url("Pixelify_Sans/PixelifySans-VariableFont_wght.ttf");
+        }
+
+        :root {
+            --bg: #09090b;
+            --ouro: #e8c76b;
+            --ouro-fraco: #7a6a3e;
+            --texto: #ececec;
+            --texto-fraco: #9c9ca6;
+
+            --fonte-destaque: "Pixeled", monospace;
+            --fonte-padrao: "Claude", serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: var(--bg);
+            color: var(--texto);
+            font-family: var(--fonte-padrao);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+
+        main {
+            width: min(650px, 95vw);
+
+            border: 2px solid var(--ouro);
+            box-shadow: 8px 8px 0 var(--ouro-fraco);
+
+            padding: 50px 40px;
+
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+
+            text-align: center;
+        }
+
+        h1 {
+            font-family: var(--fonte-destaque);
+            font-size: clamp(24px, 4vw, 36px);
+            color: var(--ouro);
+            letter-spacing: 2px;
+        }
+
+        p {
+            color: var(--texto-fraco);
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        button {
+            align-self: center;
+
+            font-family: var(--fonte-destaque);
+            font-size: 14px;
+            letter-spacing: 2px;
+
+            color: var(--ouro);
+            background: transparent;
+
+            border: 2px solid var(--ouro);
+
+            padding: 16px 50px;
+
+            cursor: pointer;
+
+            box-shadow: 6px 6px 0 var(--ouro-fraco);
+
+            transition: .2s ease;
+        }
+
+        button:hover {
+            transform: translate(-3px, -3px);
+            box-shadow: 9px 9px 0 var(--ouro-fraco);
+            background: rgba(232, 199, 107, .08);
+        }
+
+        button:active {
+            transform: translate(3px, 3px);
+            box-shadow: 3px 3px 0 var(--ouro-fraco);
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+
+        <h1>PORTFÓLIO</h1>
+
+        <p>
+            Aperte o botão abaixo para acessar meu portfólio.
+        </p>
+
+        <button onclick="window.location.href='portifolio.html'">
+            ENTRAR
+        </button>
+
+    </main>
+
+    <audio autoplay loop>
+        <source src="prelude.mp3" type="audio/mpeg">
+    </audio>
+
+</body>
+
+</html>
